@@ -2,7 +2,8 @@
 
 An interactive portfolio project by Sanjiban Das. It uses a fictional INR spot exchange to show how trading volume can rise while spreads widen, liquidity drops, and orders become more expensive to execute.
 
-![MarketDepth desktop execution simulator](screenshots/01-execution-simulator.png)
+<img width="1348" height="926" alt="01-execution-simulator" src="https://github.com/user-attachments/assets/37a3060d-e3c2-4bd2-b97e-7086226c9a25" />
+
 
 ## Explore the dashboard
 
@@ -10,10 +11,10 @@ Open `index.html` in your browser. It runs offline using the included files and 
 
 | View | What to try | Desktop preview |
 |---|---|---|
-| Execution Simulator | Compare a ₹2 lakh SOL/INR buy in normal and stressed markets. Then switch to ₹10 lakh or select Sell. | [Screenshot](screenshots/01-execution-simulator.png) |
-| Exchange Overview | Compare INR markets for the full sample week or one day. | [Screenshot](screenshots/02-exchange-overview.png) |
-| Liquidity Monitor | Use the hourly heatmap to identify the widest spreads. | [Screenshot](screenshots/03-liquidity-monitor.png) |
-| Incident Replay | Compare four-hour baseline, spike and recovery windows on 19 November. | [Screenshot](screenshots/04-incident-replay.png) |
+| Execution Simulator | Compare a ₹2 lakh SOL/INR buy in normal and stressed markets. Then switch to ₹10 lakh or select Sell. 
+| Exchange Overview | Compare INR markets for the full sample week or one day. 
+| Liquidity Monitor | Use the hourly heatmap to identify the widest spreads. 
+| Incident Replay | Compare four-hour baseline, spike and recovery windows on 19 November. 
 
 ## Explore order-book depth
 
@@ -37,3 +38,11 @@ Open `index.html` in your browser. It runs offline using the included files and 
 - For a selected benchmark notional, target quantity equals INR notional divided by the snapshot midpoint. The simulator fills against asks for buys and bids for sells in price priority. Side-adjusted slippage compares the volume-weighted fill price with the corresponding midpoint. Cash slippage uses only the quantity filled. Extra slippage cost appears when both orders fill completely.
 - Trading volume sums trade notional. The generated trades and hourly order books are linked by snapshot for analysis. This model uses fixed books and excludes fees, latency and order replenishment.
 - Dynamic insights use the same filtered calculations as the dashboard.
+
+- ## Screenshots
+
+  <img width="1348" height="926" alt="04-incident-replay" src="https://github.com/user-attachments/assets/2e2720d0-27f9-4fab-a4f5-bb730bb9205b" />
+<img width="1348" height="926" alt="03-liquidity-monitor" src="https://github.com/user-attachments/assets/fe937118-eff7-4103-b785-fe09e56c5ad4" />
+<img width="1363" height="936" alt="02-exchange-overview" src="https://github.com/user-attachments/assets/1b111bc8-b12c-4ffe-97b6-025ae6624986" />
+<img width="1348" height="926" alt="01-execution-simulator" src="https://github.com/user-attachments/assets/d18dffe9-a251-427e-87b7-92cc96534214" />
+
