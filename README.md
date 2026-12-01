@@ -9,7 +9,7 @@ An interactive portfolio project by Sanjiban Das. It uses a fictional INR spot e
 
 Open `index.html` in your browser. It runs offline using the included files and needs no API keys or backend.
 
-| View | What to try | Desktop preview |
+| View | What to try |
 |---|---|---|
 | Execution Simulator | Compare a ₹2 lakh SOL/INR buy in normal and stressed markets. Then switch to ₹10 lakh or select Sell. 
 | Exchange Overview | Compare INR markets for the full sample week or one day. 
