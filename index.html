@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="An interactive crypto exchange liquidity dashboard and trade execution simulator by Sanjiban Das.">
+<title>MarketDepth | Crypto Exchange Liquidity Intelligence</title>
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/market-data.js"></script>
+<script defer src="assets/dashboard.js"></script>
+</head>
+<body>
+<div class="shell">
+<aside>
+  <div class="identity"><span class="mark" aria-hidden="true">▥</span><div><strong>MarketDepth</strong><small>EXCHANGE ANALYTICS</small></div></div>
+  <nav aria-label="Dashboard pages">
+    <button data-page="simulator"><span aria-hidden="true">⇄</span> Execution Simulator</button>
+    <button data-page="overview"><span aria-hidden="true">◫</span> Exchange Overview</button>
+    <button data-page="liquidity"><span aria-hidden="true">▦</span> Liquidity Monitor</button>
+    <button data-page="incident"><span aria-hidden="true">◴</span> Incident Replay</button>
+  </nav>
+  <div class="byline">Portfolio project<strong>Sanjiban Das</strong></div>
+</aside>
+<main>
+  <header class="top"><span>Crypto Exchange Liquidity Intelligence</span><span class="badge"><i></i>Synthetic market data</span></header>
+  <section id="heading"></section>
+  <div class="filters" aria-label="Dashboard filters">
+    <label>Trading pair<select id="pair"><option>BTC/INR</option><option>ETH/INR</option><option selected>SOL/INR</option></select></label>
+    <label id="side-control">Order side<select id="side"><option>Buy</option><option>Sell</option></select></label>
+    <label id="size-control">Order size<select id="size"><option value="50000">₹50,000</option><option selected value="200000">₹2,00,000</option><option value="1000000">₹10,00,000</option></select></label>
+    <label id="hour-control">Snapshot pair<select id="hour"><option value="0">06:00 vs 10:00 IST</option><option value="1">07:00 vs 11:00 IST</option><option value="2">08:00 vs 12:00 IST</option><option value="3">09:00 vs 13:00 IST</option></select></label>
+    <label id="day-control">Period<select id="day"><option value="all">16–22 Nov 2026</option></select></label>
+    <label id="session-control">Time of day (IST)<select id="session"><option value="all">All hours</option><option value="0">00:00–05:59</option><option value="6">06:00–11:59</option><option value="12">12:00–17:59</option><option value="18">18:00–23:59</option></select></label>
+    <label>Depth from mid-price<select id="band"><option value="10">Within 10 bps (0.10%)</option><option value="25">Within 25 bps (0.25%)</option><option value="50" selected>Within 50 bps (0.50%)</option><option value="100">Within 100 bps (1.00%)</option></select></label>
+    <label>Depth side<select id="book-side"><option value="Both">Bids + asks</option><option value="Bid">Bids (sell liquidity)</option><option value="Ask">Asks (buy liquidity)</option></select></label>
+    <label id="metric-control">Heatmap metric<select id="metric"><option value="spread">Quoted spread</option><option value="depth">Available depth</option></select></label>
+    <button id="reset">Reset filters</button>
+  </div>
+  <section id="content" aria-live="polite"></section>
+  <footer>MarketDepth · Sanjiban Das <span>INR spot pairs · India Standard Time (IST)</span></footer>
+</main>
+</div>
+</body>
+</html>
